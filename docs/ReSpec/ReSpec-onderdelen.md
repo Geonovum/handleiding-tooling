@@ -72,10 +72,15 @@ De specStatus geeft de status van het document aan en kan de de volgende waarden
   goedkeuringsproces gevolgd hoeft te worden.
 
 
-#### Toekomstige ontwikkeling specStatus
+#### (toekomstige) ontwikkeling specStatus
 
-- **eo**, Verouderde versie: ***[nog verder beschrijven]***
+Zie [JIRA STD-49](https://geonovum.atlassian.net/browse/STD-49?focusedCommentId=66590). 
+
+- **eo**, Verouderde versie: ***[ToDo: end-of-life instructie]***
+  Wanneer we dit nodig hebben gaan we de beschreven stappen van JIRA uitvoeren en vastleggen.
+
 - **tg**, Teruggetrokken versie: ***[nog verder beschrijven]***
+  Wanneer we dit nodig hebben gaan we de beschreven stappen van JIRA uitvoeren en vastleggen. Als template document kan index.html van 3dbv/prod aangepast worden.
 
 
 ### SpecType
