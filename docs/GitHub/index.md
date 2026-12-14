@@ -52,10 +52,10 @@ GitHub Desktop is nu geïnstalleerd.
 
 GitHub Desktop kan worden aangepast aan persoonlijke voorkeuren. Dat doe je door in het hoofdscherm van de GitHub Desktop op het menu “File” te klikken en vervolgens voor “Opties” te kiezen.
 
-![media/image11.png](media/image11.png)
+![media/image11.png](media/image11.png)  
 In het Accounts scherm staat hoe je bent ingelogd bij GitHub. Hier kan je uitloggen en opnieuw inloggen als je meerdere GitHub Accounts hebt.
 
-![media/image12.png](media/image12.png)
+![media/image12.png](media/image12.png)  
 In het tabblad “Git” kan je je GitHub Naam eventueel aanpassen. De GitHub Email is de email die intern binnen GitHub wordt gebruikt. Die hoeft niet gewijzigd te worden.
 
 ![media/image14.png](media/image14.png)
