@@ -12,7 +12,7 @@ van dat document op GitHub naar een vaststellingsversie, consultatieversie of de
 
 Zorg dat je werkversie op GitHub helemaal klaarstaat voor publicatie door in config.js `pubDomain`, `shortName`, `publishDate`, `specStatus`, `specType` en evt. `previousMaturity` en `previousPublishDate` in te vullen. Zorg ook dat de automatische controle (bij push naar github) geen fouten meer geeft.
 
-De status van een document staat in het veld `specStatus`. Documenten met de status 'wv' (werkversie) worden niet gepubliceerd en staan alleen op github. Te publiceren documenten hebben één van de volgende statussen: 'cv','vv', 'def','ld' of 'basis'. Zie [specStatus](../ReSpec-onderdelen/#specstatus) voor de betekenis,
+De status van een document staat in het veld `specStatus`. Documenten met de status 'wv' (werkversie) worden niet gepubliceerd en staan alleen op github. Te publiceren documenten hebben één van de volgende statussen: 'cv', 'vv', 'def' of 'ld'. Zie [specStatus](../ReSpec-onderdelen/#specstatus) voor de betekenis,
 
 De velden `previousmaturity` en `previousPublishDate` moeten ingevuld zijn. Deze velden zorgen ervoor dat het nieuw gepubliceerde document verwijst naar de vorige gepubliceerde versie waardoor door steeds op 'vorige' te klikken alle versies van een document te vinden blijven.
 
@@ -33,7 +33,7 @@ Via het knopje 'Draft a new Release' start je het publicatieproces. Er verschijn
 
 Vul de velden als volgt in:
 
-- Tag: kies hier een tag voor de release. Conventie: `[specStatus]-[spectype]-[shortName]-[publishDate]/`
+- Tag: kies hier een tag voor de release. **Conventie:** `[specStatus]-[spectype]-[shortName]-[publishDate]/`
 - Release title: mens leesbare naam.
 - Set as a pre-release: gaat het om een testversie of een officiële publicatie?
 

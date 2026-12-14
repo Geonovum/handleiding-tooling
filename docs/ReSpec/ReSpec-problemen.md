@@ -27,10 +27,10 @@ Er zijn 3 soorten controles.
 
 Proof HTML en de Lychee-linkcontrole zijn blokkerend en bepalen het resultaat van `Publicatiegereed: ja/nee`. ✅ is goed. ❌ niet.  
   
-## Controle resultaten terugvinden op Github  
+## Controle resultaten terugvinden op GitHub  
   
-- De resultaten van de controles zijn te vinden onder 'Actions' op Github.  
-  <img src="../media/github-actions.png" alt="Github actions in balk" style="max-width:400px; height:auto;"/>
+- De resultaten van de controles zijn te vinden onder 'Actions' op GitHub.  
+  <img src="../media/github-actions.png" alt="GitHub actions in balk" style="max-width:400px; height:auto;"/>
   
 - Kies hier de commit die je gedaan hebt, en klik voor details op 'build > Snapshot + Checks'. Dit geeft de 'Snapshot + Checks' stappen. Grijze vinkjes zijn oké. Rode kruisen vragen om aandacht voor zaken om op te lossen.  
   <img src="../media/snapshot-checks-details.png" alt="Snapshot + Checks details" style="max-width:600px; height:auto;"/>  <img src="../media/snapshot-checks-details-2.png" alt="Snapshot + Checks details 2" style="max-width:300px; height:auto;"/>  

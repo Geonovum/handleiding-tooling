@@ -7,7 +7,7 @@ We maken standaarden met ReSpec. De inhoud van ReSpec documenten zit in Markdown
 - onderhoudt referenties en verwijzingen naar andere documentatie,
 - verzorgt de inhoudsopgave,
 - zorgt voor links naar vorige en meest recente versies,
-- heeft een integratie met Github issues.
+- heeft een integratie met GitHub issues.
 
 Het volgende diagram beschrijft het proces voor het maken van een
 ReSpec publicatie:

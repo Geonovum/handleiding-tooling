@@ -38,7 +38,7 @@ Log in met het eerder aangemaakte account.
 
 ![media/image8.png](media/image8.png)
 
-Na Klikken op Sign into Github.com, verschijnt dit scherm. Hier hoeft verder niks ingevuld te worden, dus klik op continue.
+Na Klikken op Sign into GitHub.com, verschijnt dit scherm. Hier hoeft verder niks ingevuld te worden, dus klik op continue.
 
 In dit scherm kan je desgewenst het vinkje bij het versturen van anonieme data uitzetten. Daarna klikken op Finish.
 
@@ -56,7 +56,7 @@ GitHub Desktop kan worden aangepast aan persoonlijke voorkeuren. Dat doe je door
 In het Accounts scherm staat hoe je bent ingelogd bij GitHub. Hier kan je uitloggen en opnieuw inloggen als je meerdere GitHub Accounts hebt.
 
 ![media/image12.png](media/image12.png)
-In het tabblad “Git” kan je je Github Naam eventueel aanpassen. De GitHub Email is de email die intern binnen Github wordt gebruikt. Die hoeft niet gewijzigd te worden.
+In het tabblad “Git” kan je je GitHub Naam eventueel aanpassen. De GitHub Email is de email die intern binnen GitHub wordt gebruikt. Die hoeft niet gewijzigd te worden.
 
 ![media/image14.png](media/image14.png)
 
@@ -79,16 +79,16 @@ Zie hiervoor onze [GitHub beheer](GitHub-beheer.md#github-beheer).
 
 ### Mappenstructuur in de respository
 
-![media/image16.png](media/image16.png)
-In de Repository maak je indien nodig submappen aan. Submappen zijn handig als er in je Repository meer dan één ReSpec document komt te staan. Over ReSpec meer in hoofdstuk 3.
+![media/image16.png](media/image16.png)  
+In de Repository maak je indien nodig submappen aan. Vanwege geautomatiseerde controles en publiceren heeft het het opnemen van één ReSpec document per Repository de voorkeur. Over ReSpec meer in hoofdstuk 3.
 
-Hiernaast een afbeelding van de GitHub Repository voor MIM. Twee mappen omdat MIM twee documenten bevat.
+Hiernaast een afbeelding van de GitHub Repository voor MIM. Twee mappen omdat MIM twee documenten bevat. (***2026: één document per repository***)
 
-Ook maakt GitHub standaard een readme.md aan. De readme staat in het “Markdown” formaat, waarover in de volgende paragraaf meer.
+Ook maakt GitHub een readme.md aan (als deze optie `aan` staat). De readme staat in het “Markdown” formaat, waarover in de volgende paragraaf meer.
 
 ### Readme.md
 
-In de readme.md file staat nog eens beschreven Wat de inhoud van de Repository is. Neem ook de link naar de webversie van de documenten hier op, dan is het voor bezoekers gemakkelijker om het document te openen in een browser.
+In de readme.md file staat nog eens beschreven Wat de inhoud van de Repository is. Neem ook de link naar de webversie van de documenten hier op (of voeg deze toe als `homepage`), dan is het voor bezoekers gemakkelijker om het document te openen in een browser.
 
 Neem altijd een link naar <https://docs.geostandaarden.nl/>  op, en in het geval het technische documenten betreft zoals UML’s, XSD’s, GML’s, XML’s een link naar <http://register.geostandaarden.nl> in het Readme bestand op.
 
@@ -108,9 +108,10 @@ Nadat je op “+” hebt geklikt, verschijnt het scherm hieronder.
 
 ![media/image19.png](media/image19.png)
 
-Vul hier de naam van de repository in. Gebruik een naam die kort en bondig is.Naamgevingsconventie:
+Vul hier de naam van de repository in. Gebruik een naam die kort en bondig is. 
 
-- Voor project met veel repositories. Bedenk een prefix voor het project. Bijvooorbeeld 'dso-' of 'vth-'. 
+**Naamgevingsconventie:**
+- Voor project met veel repositories, bedenk een prefix voor het project. Bijvooorbeeld 'dso-' of 'vth-'. 
 - Gebruik liever geen underscores.
 - Gebruik lowercase repository namen.
 - Laat bij een ReSpec document de shortname van het document terugkomen in de naam van het repository.
@@ -129,13 +130,14 @@ Voeg het repository ook toe aan een Team binnen de Geonovum omgeving. Dit zorgt 
 
 ![media/image20.png](media/image20.png)
 
-Start de GitHub Client, en kies in het menu File voor Clone Repository. En kies de Repository die je wil clonen (in dit geval Geonovum/MIM). Als Local Path kies je een logische plek op je PC/Laptop. (Tip: het is handig om één plek voor je Github Repositories te maken, bijvoorbeeld C:. Na het aanklikken van de knop clone wordt een lokale kopie gemaakt. Github weet welke versie je hebt opgehaald, en zal de wijzingen die je maakt netjes voor je bijhouden.
+Start de GitHub Client, en kies in het menu File voor Clone Repository. En kies de Repository die je wil clonen (in dit geval Geonovum/MIM). Als Local Path kies je een logische plek op je PC/Laptop. 
+**Tip**: het is handig om één plek voor je GitHub Repositories te maken, bijvoorbeeld `C:`. Na het aanklikken van de knop clone wordt een lokale kopie gemaakt. GitHub weet welke versie je hebt opgehaald, en zal de wijzingen die je maakt netjes voor je bijhouden.
 
 In de map die je als local path hebt opgegeven komt de mappen structuur te staan zoals hierboven beschreven.
 
 ### GitHub Pull origin: ophalen van wijzigingen
 
-Een pull commando werkt de lokale versie van je GitHub Repository bij. Wijzigingen die zijn gedaan in de centrale repository (dus op Github.com) worden ook doorgevoerd in je lokale kopie. Het uitvoeren van een pull doe je door in het menu Repository op pull te klikken.
+Een pull commando werkt de lokale versie van je GitHub Repository bij. Wijzigingen die zijn gedaan in de centrale repository (dus op GitHub.com) worden ook doorgevoerd in je lokale kopie. Het uitvoeren van een pull doe je door in het menu Repository op pull te klikken.
 
 NB: Voer dit commando regelmatig uit als er meerdere mensen in de repository werken, om conflicterende wijzigingen te voorkomen.
 
@@ -143,10 +145,8 @@ NB: Voer dit commando regelmatig uit als er meerdere mensen in de repository wer
 
 Met de knop Commit to master zet je de wijzigingen die je hebt gedaan klaar om te uploaden naar de Centrale GitHub Repository. GitHub maakt daartoe een versie aan,
 
-die je verplicht voorziet van een summary en optioneel van een Description Let op: met
-
-het committen heb je dus nog niks ge-upload.
+die je verplicht voorziet van een summary en optioneel van een Description Let op: met het committen heb je dus nog niks ge-upload.
 
 ### GitHub Push origin of Pull request: wijzigingen uploaden
 
-Nadat je de wijzigingen hebt gecommit, moeten ze richting de centrale repository. Nu zijn er twee mogelijkheden. Ofwel je hebt schrijfrechten op de Centrale Repository, of je hebt ze niet. In het eerste geval kan je een Push Origin uitvoeren, dan worden de wijzigingen meteen in de Centrale GitHub Repository verwerkt. In het tweede geval doe je een Pull request bij de eigenaar van de Repository om de wijzigingen door te voeren. Github maakt dan een eigen versie voor je aan (dat heet een fork) en vraagt aan de eigenaar van de Repository om die fork te verwerken in de Centrale Repository.
+Nadat je de wijzigingen hebt gecommit, moeten ze richting de centrale repository. Nu zijn er twee mogelijkheden. Ofwel je hebt schrijfrechten op de Centrale Repository, of je hebt ze niet. In het eerste geval kan je een Push Origin uitvoeren, dan worden de wijzigingen meteen in de Centrale GitHub Repository verwerkt. In het tweede geval doe je een Pull request bij de eigenaar van de Repository om de wijzigingen door te voeren. GitHub maakt dan een eigen versie voor je aan (dat heet een fork) en vraagt aan de eigenaar van de Repository om die fork te verwerken in de Centrale Repository.

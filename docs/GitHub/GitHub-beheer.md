@@ -7,7 +7,7 @@ Geldt voor organisaties Geonovum en Geonovum-labs (**Geonovum-labs nog zonder te
 
 GitHub beheerders zijn te vinden in het github [gebuikersoverzicht](https://github.com/orgs/Geonovum/people?query=role%3Aowner).
 
-**Regel:** Alle teamleden hebben 2FA aanstaan. (Vanuit Github required voor contributors) [Configure 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)
+**Regel:** Alle teamleden hebben 2FA aanstaan. (Vanuit GitHub required voor contributors) [Configure 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)
 
 
 **Regel:** Om lid te worden van de Geonovum organisatie op GitHub moet je een actief email adres hebben bij Geonovum of op de pas-toe-of-leg-uit lijst staan.
@@ -59,7 +59,7 @@ Triage | Read permissions plus manage issues and pull requests.
 Maintain | Write permissions plus manage issues, pull requests and some repository settings (e.g. *github pages*).
 Admin | Full access to repositories including **sensitive and destructive** actions.
 
-**Regel:** Repositories vallen onder een Github-team waarvan de `maintainer` de roles bepaalt. De GitHub beheerders voeren het uit.
+**Regel:** Repositories vallen onder een GitHub-team waarvan de `maintainer` de roles bepaalt. De GitHub beheerders voeren het uit.
 
 **Regel:** Outside_collaborators welke aanpassingen op een Geonovum repository doen, krijgen in beginsel de role `Write`.
 
