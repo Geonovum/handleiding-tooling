@@ -14,7 +14,7 @@ Zorg dat je werkversie op GitHub helemaal klaarstaat voor publicatie door in con
 
 De status van een document staat in het veld `specStatus`. Documenten met de status 'wv' (werkversie) worden niet gepubliceerd en staan alleen op github. Te publiceren documenten hebben één van de volgende statussen: 'cv', 'vv', 'def' of 'ld'. Zie [specStatus](../ReSpec-onderdelen/#specstatus) voor de betekenis,
 
-De velden `previousmaturity` en `previousPublishDate` moeten ingevuld zijn. Deze velden zorgen ervoor dat het nieuw gepubliceerde document verwijst naar de vorige gepubliceerde versie waardoor door steeds op 'vorige' te klikken alle versies van een document te vinden blijven.
+De velden `previousmaturity` en `previousPublishDate` moeten ingevuld zijn (*behalve bij eerste publicatie*). Deze velden zorgen ervoor dat het nieuw gepubliceerde document verwijst naar de vorige gepubliceerde versie waardoor door steeds op 'vorige' te klikken alle versies van een document te vinden blijven.
 
 **Noot:** Automatisch publiceren werkt alleen wanneer er, conform de [werkwijze](./index.md#respec-via-markdown), één ReSpec document in een repository staat. Als er meerdere Respec documenten in een repository staan kun je [handmatig publiceren](#handmatig-publiceren-van-respec-document).
 
@@ -24,8 +24,10 @@ De velden `previousmaturity` en `previousPublishDate` moeten ingevuld zijn. Deze
 
 Details om problemen op te lossen staan op een [aparte pagina](ReSpec-problemen.md/#fouten-bij-push-oplossen) en zijn alleen van toepassing als er problemen (❌) in het document aanwezig zijn.  
 
+Check of de webtoegankelijkheid in orde is (via GitHub - actions - summary bij commit - artifacts - validation-reports => download -> wcag-report.json). **NB:** Behoeft aanpassing.
+
   
-## Stap 3: Maak een (Test)Release
+## Stap 3: Maak een (Test) Release
 
 Via het knopje 'Draft a new Release' start je het publicatieproces. Er verschijnt het volgende scherm:
 
@@ -33,7 +35,8 @@ Via het knopje 'Draft a new Release' start je het publicatieproces. Er verschijn
 
 Vul de velden als volgt in:
 
-- Tag: kies hier een tag voor de release. **Conventie:** `[specStatus]-[spectype]-[shortName]-[publishDate]/`
+- Tag: kies hier een tag voor de release. 
+  **Conventie:** `[specStatus]-[spectype]-[shortName]-[publishDate]/`
 - Release title: mens leesbare naam.
 - Set as a pre-release: gaat het om een testversie of een officiële publicatie?
 
@@ -46,13 +49,12 @@ Voor deze automatische publicatie gelden de volgende eisen, naast uitgangspunten
 
 Meer documentatie staat in de readme van [NL-ReSpec-template](https://github.com/Geonovum/NL-ReSpec-template?tab=readme-ov-file#automatische-checks-en-build).
 
-### Stap 4: Zet de 'specStatus' weer op werkversie
+## Stap 4: Zet de 'specStatus' weer op werkversie
 
-Als de publicatie gelukt is begin het werk aan de volgende versie. Deze
-start weer als werkversie. Zet in je beheerdocument de specStatus weer op 'wv'.
+Als de publicatie gelukt is begin het werk aan de volgende versie. Deze start weer als werkversie. Zet in je beheerdocument de specStatus weer op 'wv'.
 
 
-### Configureren van de automatische workflow
+## Configureren van de automatische workflow
 
 Bij het maken van een nieuw ReSpec document via de [template](https://github.com/Geonovum/NL-ReSpec-template) krijg je de workflow automatisch. De repository bevat dan alleen twee kleine workflows in `.github/workflows/`: `main.yml` en `visual-regression.yml`. Die roepen de centrale build-, controle- en publicatiestappen aan uit [NL-ReSpec-workflows](https://github.com/Geonovum/NL-ReSpec-workflows). Pas deze twee bestanden niet zelf aan; ze worden centraal bijgehouden.
 
