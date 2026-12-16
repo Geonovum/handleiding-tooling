@@ -66,10 +66,10 @@ Staat de workflow er niet in, vraag dan Linda, Wilko, Inge of Matthijs om je rep
 1. Maak in je eigen repository via **Add file** → **Create new file** het bestand `.github/workflows/main.yml` aan en plak de inhoud van `main.yml` erin. Doe hetzelfde voor `visual-regression.yml`.
 1. Staan er in `.github/workflows/` nog oude bestanden zoals `build.yml`, `publish.yml` of `pdf.js`, verwijder die dan.
 
-## 'Handmatig' publiceren van respec document.
+## 'Handmatig' publiceren van ReSpec document.
 
 Het is ook mogelijk om documenten handmatig te publiceren op docs.geostandaarden.nl:
 
 - docs.geostandaarden.nl is een mirror van: <https://github.com/Geonovum/docs.geostandaarden.nl/>
-- Bij handmatige publicatie wijzig je rechtstreeks de repository. Maak in dit geval een pull request voor het repository met de publish-versie van je respec-document' (~ snapshot.html als index.html +media) en laat het goedkeuren zoals hierboven beschreven.
+- Bij handmatige publicatie wijzig je rechtstreeks de repository. Maak in dit geval een pull request voor het repository met de publish-versie van je ReSpec-document' (~ snapshot.html als index.html +media) en laat het goedkeuren zoals hierboven beschreven.
 - In noodgevallen kunnen beheerders ook zonder pull request wijzigingen doorvoeren. In dat geval moet <docs.geostandaarden.nl> handmatig gesynchroniseerd worden. Dat kan via <https://github.com/Geonovum/docs.geostandaarden.nl/actions/workflows/deploy.yml> . Hier zie je een knopje: ‘Run workflow’.

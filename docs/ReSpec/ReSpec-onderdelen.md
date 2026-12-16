@@ -216,7 +216,7 @@ De gevonden zoekresultaten kunnen worden overgenomen in het ReSpec document.
 Omdat wij ervoor hebben gekozen om documenten te schrijven in Markdown,
 gebruiken wij niet alle ReSpec functionaliteit. In dit hoofdstuk worden de
 speciale ReSpec functies beschreven die als HTML code in het Markdown document
-kunnen wordnen opgenomen, of die in de door respec gegenereerde HTML file kunnen
+kunnen wordnen opgenomen, of die in de door ReSpec gegenereerde HTML file kunnen
 worden neergezet. Het gebruik van deze functionaliteit vereist dus wel HTML
 kennis.
 
