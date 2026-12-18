@@ -125,7 +125,7 @@ zijn vastgesteld.
     van de standaard. Deze documentatie betreft niet een standaard of onderdeel
     daarvan, zoals een handreiking of werkafspraak.
 
-### pubDomain [beheer?]
+### beher van pubDomains
 
 pubDomain zorgt voor een groepering van de documenten op
 docs.geostandaarden.nl en is onderdeel van de URL in.
@@ -134,6 +134,8 @@ veranderen is moet je hier goed over nadenken en alleen in overleg nieuwe
 toevoegen.
 
 **Regel:** een pubdomain mag geen hoofdletters of spaties bevatten.
+
+**Regel:** een projectnaam is niet geschikt als pubdomain
 
 De actuele lijst van pubdomains staat op <https://docs.geostandaarden.nl/pubDomainList.json>
 
@@ -153,7 +155,7 @@ meer worden gebruikt voor nieuwe publicaties. Zie hiervoor de volgende lijst:
 
 ## shortName
 
-Korte identificatie van het document die gebruikt wordt in de URL. 
+Korte identificatie van het document die gebruikt wordt in de URL.
 Gebruik lowercase en vermijd spaties. Spaties worden vervangen door '-'.
 
 **Regel:** shortName mag geen uppercase letters bevatten.
