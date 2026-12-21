@@ -125,7 +125,7 @@ zijn vastgesteld.
     van de standaard. Deze documentatie betreft niet een standaard of onderdeel
     daarvan, zoals een handreiking of werkafspraak.
 
-### beher van pubDomains
+### beheer van pubDomains
 
 pubDomain zorgt voor een groepering van de documenten op
 docs.geostandaarden.nl en is onderdeel van de URL in.
