@@ -26,7 +26,9 @@ De velden `previousmaturity` en `previousPublishDate` moeten ingevuld zijn (*beh
 
 Details om problemen op te lossen staan op een [aparte pagina](ReSpec-problemen.md/#fouten-bij-push-oplossen) en zijn alleen van toepassing als er problemen (❌) in het document aanwezig zijn.  
 
-Check of de webtoegankelijkheid in orde is (via GitHub - actions - summary bij commit - artifacts - validation-reports => download -> wcag-report.json). **NB:** Behoeft aanpassing.
+Check of de webtoegankelijkheid in orde is (via GitHub - actions - summary bij commit - artifacts - validation-reports => download -> wcag-report.json).  **NB:** Behoeft aanpassing.
+
+Indien het links naar laatste versie e.d. ontbreken, check dan de aanwezigheid van alle verplichte velden, zie stap 1.
 
   
 ## Stap 3: Maak een (Test) Release
